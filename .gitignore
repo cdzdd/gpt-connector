@@ -1,0 +1,10 @@
+node_modules/
+conversations/
+*.log
+*.tmp
+.env
+.env.*
+.claude/skills/gpt-connector/
+
+.playwright-cli/
+tmp-*.json

@@ -1,0 +1,25 @@
+{
+  "name": "gpt-connector",
+  "version": "0.1.0",
+  "description": "CLI and Claude Code skill for pulling ChatGPT conversations into Claude Code.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "gptconnect": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=21"
+  },
+  "scripts": {
+    "test": "node --test test/unit/*.test.js",
+    "test:real": "node test/integration/real-chatgpt.test.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "README.md",
+    "README_zh.md",
+    "LICENSE"
+  ]
+}
